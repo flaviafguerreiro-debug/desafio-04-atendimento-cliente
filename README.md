@@ -7,7 +7,7 @@ Analisar o desempenho do atendimento ao cliente utilizando SQL .
 ## Estrutura do Projeto
 
 - der.png → Diagrama Entidade Relacionamento (DER)
-- Analise Atendimento_Cliente.sql → Consultas SQL utilizadas na análise
+- consultas.sql → Consultas SQL utilizadas na análise
 
 
 ## Principais Resultados
