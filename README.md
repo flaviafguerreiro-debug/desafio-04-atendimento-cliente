@@ -2,17 +2,17 @@
 
 ## Objetivo
 
-Analisar o desempenho do atendimento ao cliente utilizando SQL e Power BI.
+Analisar o desempenho do atendimento ao cliente utilizando SQL .
 
 ## Estrutura do Projeto
 
 - der.png → Diagrama Entidade Relacionamento (DER)
-- consultas.sql → Consultas SQL utilizadas na análise
-- Dashboard Power BI → Análise visual dos indicadores
+- Analise Atendimento_Cliente.sql → Consultas SQL utilizadas na análise
+
 
 ## Principais Resultados
 
-- Total de chamados: 42.000
+- Total de : 42.000
 - Tempo médio de atendimento: 15,60 minutos
 - Mediana: 13 minutos
 - Média de satisfação: 3,47
